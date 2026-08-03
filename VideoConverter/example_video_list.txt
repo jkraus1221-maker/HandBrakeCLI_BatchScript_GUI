@@ -1,0 +1,9 @@
+# Put one video path on each line.
+# Quotes are optional unless you prefer them for readability.
+"D:\Videos\Movie One.mkv"
+D:\Videos\Movie Two.mp4
+
+# Relative paths are resolved from this text file's folder.
+Samples\Episode 01.m2ts
+
+; Lines beginning with a semicolon are also comments.
