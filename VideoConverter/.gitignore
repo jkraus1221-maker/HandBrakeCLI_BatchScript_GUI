@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv.repair-backup-*/
+venv/
+
+# Application-generated runtime data
+backups/
+config/
+logs/
+presets/
+*.db
+tool_paths.json
+setup.log
