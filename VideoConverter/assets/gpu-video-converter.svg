@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="GPU Video Converter">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2459d3"/>
+      <stop offset="1" stop-color="#18a67e"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#background)"/>
+  <path d="M66 70h124a18 18 0 0 1 18 18v80a18 18 0 0 1-18 18H66a18 18 0 0 1-18-18V88a18 18 0 0 1 18-18Z" fill="#fff" opacity=".96"/>
+  <path d="m111 101 51 27-51 27Z" fill="#2459d3"/>
+  <path d="M78 49v21M118 49v21M158 49v21M198 49v21M78 186v21M118 186v21M158 186v21M198 186v21" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M48 101H27M48 141H27M208 101h21M208 141h21" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+</svg>
